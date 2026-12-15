@@ -1,6 +1,6 @@
 # IoTPR10P2 - Growth Strategy та Data Monetization: «AquaSense» (частина 2)
 
-Практична робота 10.2, **варіант 5: Smart Water Management for Utilities**. Продовження [IoTPR10](../IoTPR10) (частина 1:
+Практична робота 10.2, **варіант 5: Smart Water Management for Utilities**. Продовження [IoTPR10](https://github.com/TralalelaTralala/IoTPR10) (частина 1:
 B2B2C-модель, shared savings, план розгортання, регуляторика, cash flow). Тут - монетизація даних, стратегія зростання
 AARRR, масштабування, метрики, фінансування і вихід.
 
