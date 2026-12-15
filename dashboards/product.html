@@ -1,0 +1,38 @@
+<!doctype html><html lang="uk"><meta charset="utf-8"><title>Product dashboard</title><style>
+*{box-sizing:border-box} body{margin:0;background:#f3f5f8;font:13px/1.4 'Segoe UI',Arial,sans-serif;color:#1c2433}
+header{display:flex;justify-content:space-between;align-items:center;background:#0f2a4a;color:#fff;padding:12px 20px}
+header b{font-size:17px} header span{opacity:.75}
+main{padding:14px 18px;display:grid;gap:12px}
+.row{display:grid;gap:12px} .k6{grid-template-columns:repeat(6,1fr)} .k4{grid-template-columns:repeat(4,1fr)} .c2{grid-template-columns:1.4fr 1fr} .c3{grid-template-columns:repeat(3,1fr)}
+.card{background:#fff;border:1px solid #e3e7ee;border-radius:10px;padding:12px 14px}
+.kpi b{display:block;font-size:24px;margin:2px 0} .kpi small{color:#667085} .kpi .t{font-size:12px;color:#667085}
+.g{color:#2e7d32} .y{color:#c77700} .r{color:#c62828}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px} .dg{background:#2e7d32} .dy{background:#e6a100} .dr{background:#c62828}
+h3{margin:0 0 8px;font-size:13px;color:#475467;text-transform:uppercase;letter-spacing:.03em}
+table{width:100%;border-collapse:collapse} td,th{padding:5px 6px;border-bottom:1px solid #eef1f5;text-align:left} th{color:#667085;font-weight:600;font-size:12px}
+.bar{height:16px;background:#1f6feb;border-radius:3px} .muted{color:#667085}
+svg{width:100%;height:150px}
+</style><body><header><b>AquaSense · Product dashboard</b><span>макет · дані моделі на грудень 2028</span></header><main>
+<div class="row k6">
+<div class="card kpi"><div class="t"><span class="dot dg"></span>Activation (перший графік до 15 хв)</div><b>74 %</b><small>ціль 70 %</small></div>
+<div class="card kpi"><div class="t"><span class="dot dg"></span>Час до першої цінності</div><b>9 хв</b><small>медіана від QR до графіка</small></div>
+<div class="card kpi"><div class="t"><span class="dot dy"></span>DAU / MAU</div><b>23 %</b><small>ціль 25 %</small></div>
+<div class="card kpi"><div class="t"><span class="dot dg"></span>MAU</div><b>12 900</b><small>+9 % MoM</small></div>
+<div class="card kpi"><div class="t"><span class="dot dg"></span>Доступність даних</div><b>98.7 %</b><small>пакети за добу</small></div>
+<div class="card kpi"><div class="t"><span class="dot dg"></span>Реакція на протікання до 1 год</div><b>64 %</b><small>ціль 60 %</small></div>
+</div>
+<div class="row c2">
+<div class="card"><h3>Retention когорт застосунку (D1 / D7 / D30 / D90)</h3><table><tr><th>Когорта</th><th>D1</th><th>D7</th><th>D30</th><th>D90</th></tr><tr><td>Березень 2028</td><td style="background:rgba(31,111,235,0.72);color:#fff;text-align:center">72 %</td><td style="background:rgba(31,111,235,0.58);color:#fff;text-align:center">58 %</td><td style="background:rgba(31,111,235,0.47);color:#1c2433;text-align:center">47 %</td><td style="background:rgba(31,111,235,0.40);color:#1c2433;text-align:center">40 %</td></tr><tr><td>Травень 2028</td><td style="background:rgba(31,111,235,0.74);color:#fff;text-align:center">74 %</td><td style="background:rgba(31,111,235,0.60);color:#fff;text-align:center">60 %</td><td style="background:rgba(31,111,235,0.49);color:#1c2433;text-align:center">49 %</td><td style="background:rgba(31,111,235,0.42);color:#1c2433;text-align:center">42 %</td></tr><tr><td>Липень 2028</td><td style="background:rgba(31,111,235,0.73);color:#fff;text-align:center">73 %</td><td style="background:rgba(31,111,235,0.61);color:#fff;text-align:center">61 %</td><td style="background:rgba(31,111,235,0.50);color:#1c2433;text-align:center">50 %</td><td style="background:rgba(31,111,235,0.43);color:#1c2433;text-align:center">43 %</td></tr><tr><td>Вересень 2028</td><td style="background:rgba(31,111,235,0.76);color:#fff;text-align:center">76 %</td><td style="background:rgba(31,111,235,0.63);color:#fff;text-align:center">63 %</td><td style="background:rgba(31,111,235,0.52);color:#fff;text-align:center">52 %</td><td style="background:rgba(31,111,235,0.00);color:#1c2433;text-align:center"></td></tr><tr><td>Листопад 2028</td><td style="background:rgba(31,111,235,0.77);color:#fff;text-align:center">77 %</td><td style="background:rgba(31,111,235,0.64);color:#fff;text-align:center">64 %</td><td style="background:rgba(31,111,235,0.00);color:#1c2433;text-align:center"></td><td style="background:rgba(31,111,235,0.00);color:#1c2433;text-align:center"></td></tr></table>
+<p class="muted">Ціль: 72 / 58 / 47 / 40 %. Тижневий звіт про споживання з 07.2028 підняв D30 на 3 п.п.</p></div>
+<div class="card"><h3>Використання функцій (частка MAU)</h3><table>
+<tr><td>Погодинний графік</td><td>81 %</td><td style="width:45%"><div class="bar" style="width:81%"></div></td></tr>
+<tr><td>Прогноз рахунку</td><td>57 %</td><td><div class="bar" style="width:57%"></div></td></tr>
+<tr><td>Сповіщення про протікання (увімкнено)</td><td>66 %</td><td><div class="bar" style="width:66%"></div></td></tr>
+<tr><td>Порівняння з сусідами</td><td>38 %</td><td><div class="bar" style="width:38%"></div></td></tr>
+<tr><td>Оплата в застосунку</td><td>29 %</td><td><div class="bar" style="width:29%"></div></td></tr>
+<tr><td>Запрошення сусіда</td><td>9 %</td><td><div class="bar" style="width:9%"></div></td></tr></table></div></div>
+<div class="row c3">
+<div class="card"><h3>Якість пристроїв</h3><table><tr><td>Перший пакет до 15 хв після монтажу</td><td><b>96 %</b></td></tr><tr><td>Ризик батареї (< 3 р.)</td><td><b>0.6 %</b></td></tr><tr><td>Повторні передачі NB-IoT</td><td><b>4.1 %</b></td></tr></table></div>
+<div class="card"><h3>Мережа (водоканал)</h3><table><tr><td>Нових витоків / тиждень на 100 км</td><td><b>2.4</b></td></tr><tr><td>Хибні спрацювання акустики</td><td><b>13 %</b></td></tr><tr><td>Медіана до ремонту</td><td><b>61 год</b></td></tr></table></div>
+<div class="card"><h3>Продуктивність платформи</h3><table><tr><td>Затримка API p95</td><td><b>180 мс</b></td></tr><tr><td>Помилки API</td><td><b>0.12 %</b></td></tr><tr><td>Доступність застосунку</td><td><b>99.93 %</b></td></tr></table></div>
+</div></main></body></html>

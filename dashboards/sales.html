@@ -1,0 +1,33 @@
+<!doctype html><html lang="uk"><meta charset="utf-8"><title>Sales dashboard</title><style>
+*{box-sizing:border-box} body{margin:0;background:#f3f5f8;font:13px/1.4 'Segoe UI',Arial,sans-serif;color:#1c2433}
+header{display:flex;justify-content:space-between;align-items:center;background:#0f2a4a;color:#fff;padding:12px 20px}
+header b{font-size:17px} header span{opacity:.75}
+main{padding:14px 18px;display:grid;gap:12px}
+.row{display:grid;gap:12px} .k6{grid-template-columns:repeat(6,1fr)} .k4{grid-template-columns:repeat(4,1fr)} .c2{grid-template-columns:1.4fr 1fr} .c3{grid-template-columns:repeat(3,1fr)}
+.card{background:#fff;border:1px solid #e3e7ee;border-radius:10px;padding:12px 14px}
+.kpi b{display:block;font-size:24px;margin:2px 0} .kpi small{color:#667085} .kpi .t{font-size:12px;color:#667085}
+.g{color:#2e7d32} .y{color:#c77700} .r{color:#c62828}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px} .dg{background:#2e7d32} .dy{background:#e6a100} .dr{background:#c62828}
+h3{margin:0 0 8px;font-size:13px;color:#475467;text-transform:uppercase;letter-spacing:.03em}
+table{width:100%;border-collapse:collapse} td,th{padding:5px 6px;border-bottom:1px solid #eef1f5;text-align:left} th{color:#667085;font-weight:600;font-size:12px}
+.bar{height:16px;background:#1f6feb;border-radius:3px} .muted{color:#667085}
+svg{width:100%;height:150px}
+</style><body><header><b>AquaSense · Sales dashboard</b><span>макет · дані моделі на грудень 2028</span></header><main>
+<div class="row k6">
+<div class="card kpi"><div class="t"><span class="dot dg"></span>Зважений pipeline</div><b>3.4x плану</b><small>нові ARR 2029</small></div>
+<div class="card kpi"><div class="t"><span class="dot dy"></span>Win rate тендерів</div><b>33 %</b><small>ціль 35 %</small></div>
+<div class="card kpi"><div class="t"><span class="dot dg"></span>CAC контракту водоканалу</div><b>1.3 млн грн</b><small>цикл угоди 11 міс.</small></div>
+<div class="card kpi"><div class="t"><span class="dot dg"></span>CAC мешканця (змішаний)</div><b>109 грн</b><small>ціль <= 110</small></div>
+<div class="card kpi"><div class="t"><span class="dot dg"></span>LTV:CAC мешканця</div><b>12.8x</b><small>ціль >= 10x</small></div>
+<div class="card kpi"><div class="t"><span class="dot dg"></span>Нових підписників / міс.</div><b>780</b><small>пілотне місто</small></div>
+</div>
+<div class="row c2">
+<div class="card"><h3>Воронка водоканалів (накопичено з 2027)</h3><table><tr><td style="width:40%">Ліди (водоканали)</td><td><div class="bar" style="width:100%"></div></td><td>42</td></tr><tr><td style="width:40%">Зустрічі з директором</td><td><div class="bar" style="width:45%"></div></td><td>19</td></tr><tr><td style="width:40%">Пропозиції / ТЕО</td><td><div class="bar" style="width:19%"></div></td><td>8</td></tr><tr><td style="width:40%">Тендери Prozorro</td><td><div class="bar" style="width:10%"></div></td><td>4</td></tr><tr><td style="width:40%">Підписано</td><td><div class="bar" style="width:2%"></div></td><td>1</td></tr></table></div>
+<div class="card"><h3>CAC мешканця за каналами</h3><table><tr><td>Вкладка в рахунок + QR</td><td>45 грн</td><td style="width:45%"><div class="bar" style="width:17%;background:#2e9e6b"></div></td></tr><tr><td>Реферали</td><td>70 грн</td><td style="width:45%"><div class="bar" style="width:27%;background:#2e9e6b"></div></td></tr><tr><td>Страховики</td><td>110 грн</td><td style="width:45%"><div class="bar" style="width:42%;background:#2e9e6b"></div></td></tr><tr><td>Контент / медіа</td><td>150 грн</td><td style="width:45%"><div class="bar" style="width:58%;background:#e39b2d"></div></td></tr><tr><td>ОСББ</td><td>160 грн</td><td style="width:45%"><div class="bar" style="width:62%;background:#e39b2d"></div></td></tr><tr><td>Монтажники</td><td>220 грн</td><td style="width:45%"><div class="bar" style="width:85%;background:#c62828"></div></td></tr><tr><td>Соцмережі</td><td>260 грн</td><td style="width:45%"><div class="bar" style="width:100%;background:#c62828"></div></td></tr></table></div></div>
+<div class="row c2">
+<div class="card"><h3>Угоди в роботі</h3><table><tr><th>Водоканал</th><th>Етап</th><th>ARR, млн грн</th><th>Ймовірність</th></tr>
+<tr><td>Місто 2 (210 тис.)</td><td>погодження інвестпрограми</td><td>110</td><td>70 %</td></tr><tr><td>Місто 3 (150 тис.)</td><td>ТЕО з МФО</td><td>75</td><td>40 %</td></tr>
+<tr><td>Місто 4 (250 тис.)</td><td>пілот DMA</td><td>130</td><td>30 %</td></tr><tr><td>Місто 5 (90 тис.)</td><td>перша зустріч</td><td>45</td><td>10 %</td></tr></table></div>
+<div class="card"><h3>Win / loss (тендери 2027-2028)</h3><table><tr><td>Виграно</td><td>1</td><td class="muted">кейс пілоту, оплата з економії</td></tr>
+<tr><td>Програно: ціна</td><td>1</td><td class="muted">конкурент з продажем обладнання</td></tr><tr><td>Програно: регулятор</td><td>1</td><td class="muted">не погоджена інвестпрограма</td></tr>
+<tr><td>Скасовано</td><td>1</td><td class="muted">бюджет міста</td></tr></table></div></div></main></body></html>
